@@ -1,0 +1,11 @@
+
+📧 EMAIL KAMPANYA ZAMANLAMA ÖNERİLERİ
+=====================================
+
+✅ EN İYİ SAATLER: 8, 7, 9:00
+❌ KAÇINILACAK SAATLER: 0, 1, 22:00
+
+✅ EN İYİ GÜNLER: Thursday, Monday, Tuesday
+❌ KAÇINILACAK GÜNLER: Wednesday, Saturday, Sunday
+
+🕐 EN ETKİLİ ZAMAN DİLİMİ: Morning
